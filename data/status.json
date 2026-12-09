@@ -1,9 +1,9 @@
 {
-	"attemptedAt": "2026-12-08T12:36:02.679Z",
-	"ok": true,
-	"error": null,
+	"attemptedAt": "2026-12-09T12:06:15.915Z",
+	"ok": false,
+	"error": "generation failed at the weather stage: Open-Meteo returned a null for soil_temperature_6cm at 2026-12-16T01:00:00.000Z. The whole response is rejected rather than returning the good prefix.",
 	"artifactGeneratedAt": "2026-12-08T12:36:02.679Z",
-	"consecutiveFailures": 0,
+	"consecutiveFailures": 1,
 	"narration": {
 		"outcome": "ran",
 		"error": null
