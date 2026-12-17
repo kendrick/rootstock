@@ -1,9 +1,9 @@
 {
-	"attemptedAt": "2026-12-14T12:18:58.504Z",
+	"attemptedAt": "2026-12-17T12:24:26.862Z",
 	"ok": false,
 	"error": "generation failed at the weather stage: fetch failed",
 	"artifactGeneratedAt": "2026-12-12T12:08:20.447Z",
-	"consecutiveFailures": 1,
+	"consecutiveFailures": 2,
 	"narration": {
 		"outcome": "ran",
 		"error": null
