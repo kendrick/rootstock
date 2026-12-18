@@ -1,11 +1,11 @@
 {
-	"attemptedAt": "2026-12-17T12:24:26.862Z",
-	"ok": false,
-	"error": "generation failed at the weather stage: fetch failed",
-	"artifactGeneratedAt": "2026-12-12T12:08:20.447Z",
-	"consecutiveFailures": 2,
+	"attemptedAt": "2026-12-18T12:40:29.432Z",
+	"ok": true,
+	"error": null,
+	"artifactGeneratedAt": "2026-12-18T12:40:29.432Z",
+	"consecutiveFailures": 0,
 	"narration": {
-		"outcome": "ran",
-		"error": null
+		"outcome": "failed",
+		"error": "The Narrator ran into a problem."
 	}
 }
